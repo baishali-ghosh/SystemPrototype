@@ -22,7 +22,7 @@ class ShortPollingExample
                 //string currentStatus = await serverStatusDao.GetStatusByIdAsync(serverId).Status;
                 var targetStatus = "Created_" + new Random().Next(10,40);
                 Task.Run(() => UpdateServerStatusAfterDelay(serverId, targetStatus, 5));
-                await LongPollServerStatus(serverId, "Created", "Created", waitingFor);
+                await LongPollServerStatus(serverId, "Created", "Created");
                 // Reset the status of the server back so sim works
                 await UpdateServerStatusAfterDelay(serverId, "Created", 1);
             
