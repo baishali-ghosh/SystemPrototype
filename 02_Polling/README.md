@@ -37,7 +37,7 @@ This application demonstrates a simple polling mechanism to check the status of 
          last_updated DATETIME
      );
      ```
-   - Update the connection string in `Polling/Program.cs`:
+   - Update the connection string in `02_Polling/Program.cs`:
      ```csharp
      private static readonly string connectionString = "your_connection_string_here";
      ```
@@ -59,4 +59,4 @@ This application demonstrates a simple polling mechanism to check the status of 
 ## Code Structure
 
 - **DataAccess/ServerStatusDao.cs**: Contains the DAO implementation for interacting with the `server_status` table.
-- **Polling/Program
+- **02_Polling/Program
